@@ -13,3 +13,7 @@ h2 {color: rgb(86, 85, 85);
 p {
     font-size: 15px;
 }
+img, figure {
+    display: block; /* Ensures the element takes up its own horizontal line */
+    float: none;
+}

@@ -17,3 +17,10 @@ img, figure {
     display: block; /* Ensures the element takes up its own horizontal line */
     float: none;
 }
+img {
+    display: block; /* Required for margin auto to work */
+    margin-left: auto; /* pushes from the left */
+    margin-right: auto; /* pushes from the right */
+    width: 50%; /* Decreases size to 50% of its container (or use px like 300px) */
+    height: auto; /* Keeps the original aspect ratio */
+}

@@ -24,7 +24,3 @@ img {
     width: 50%; /* Decreases size to 50% of its container (or use px like 300px) */
     height: auto; /* Keeps the original aspect ratio */
 }
-.spaced-image {
-    display: block;
-    margin-bottom: 20px;
-}

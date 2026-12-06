@@ -24,12 +24,7 @@ img {
     width: 50%; /* Decreases size to 50% of its container (or use px like 300px) */
     height: auto; /* Keeps the original aspect ratio */
 }
-ul {
-    /* Adds an empty row of space above the entire list */
-    margin-top: 20px;
-}
-
-li {
-    /* Adds an empty row of space below each bullet point */
-    margin-bottom: 10px;
+.spaced-image {
+    display: block;
+    margin-bottom: 20px;
 }

@@ -24,3 +24,12 @@ img {
     width: 50%; /* Decreases size to 50% of its container (or use px like 300px) */
     height: auto; /* Keeps the original aspect ratio */
 }
+.media-container {
+    display: flex; /* Places the image and text side-by-side */
+    align-items: center; /* Verically centers the text with the image */
+    gap: 20px; /* Adds clean space between the image and text */
+}
+.media-container img {
+    width: 250px; /* Controls the image size */
+    height: auto; /* Prevents the image from being stretched */
+}

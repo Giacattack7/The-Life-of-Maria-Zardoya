@@ -33,3 +33,8 @@ img {
     width: 250px; /* Controls the image size */
     height: auto; /* Prevents the image from being stretched */
 }
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}

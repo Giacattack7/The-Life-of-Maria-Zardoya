@@ -56,3 +56,10 @@ ul li a {
 ul li a:hover {
     background-color: #111111;
 }
+ul:not(.resume-list) {
+  /* your existing navbar ul styles */
+}
+
+ul:not(.resume-list) li {
+  /* your existing navbar li styles */
+}
